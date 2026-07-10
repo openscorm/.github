@@ -1,0 +1,48 @@
+# .github/ISSUE_TEMPLATE/chore.yml
+name: "🧹 Chore"
+description: "Maintenance, setup, provisioning, or housekeeping with no production behavior change"
+title: "[chore] "
+labels: ["chore"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What needs to be done?
+    validations:
+      required: true
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Steps or items to complete.
+      placeholder: |
+        - [ ] Step 1
+        - [ ] Step 2
+        - [ ] Step 3
+    validations:
+      required: false
+  - type: textarea
+    id: related
+    attributes:
+      label: Related issues or pull requests
+      description: Optional. Link related work.
+      placeholder: |
+        Closes #123
+        Related to #456
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: Optional hint. The team may reprioritize.
+      options:
+        - Not set
+        - Low
+        - Normal
+        - High
+        - Blocker
+      default: 0
+    validations:
+      required: false
