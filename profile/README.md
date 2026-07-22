@@ -1,14 +1,14 @@
 # OpenSCORM
 
-_[Tagline to be completed - a sentence describing what OpenSCORM is and who it serves.]_
+Open-source SCORM hosting at one predictable, flat monthly price. Upload your packages, deliver them through any LMS (or none), and track completions for audit.
 
 ## Projects
 
-- **[platform](https://github.com/openscorm/platform)**: the OpenSCORM monorepo - API, libraries, web applications, extensions, integrations, infrastructure, and documentation.
+- **[web](https://github.com/openscorm/web)**: the React front-end for OpenSCORM, open source under the GNU AGPL v3 license.
 
 ## Documentation
 
-Full documentation for OpenSCORM is published at _[URL to be completed]_.
+Full documentation for OpenSCORM is published at [www.openscorm.com/docs](https://www.openscorm.com/docs).
 
 ## Contributing
 
