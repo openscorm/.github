@@ -1,10 +1,10 @@
 # OpenSCORM
 
-Open-source SCORM hosting at one predictable, flat monthly price. Upload your packages, deliver them through any LMS (or none), and track completions for audit.
+Hosted SCORM content delivery at one predictable, flat monthly price. Upload your packages, deliver them through any LMS (or none), and track completions for audit.
 
 ## Projects
 
-- **[web](https://github.com/openscorm/web)**: the React front-end for OpenSCORM, open source under the GNU AGPL v3 license.
+- **[web](https://github.com/openscorm/web)**: the open-source web client for OpenSCORM, under the GNU AGPL v3 license.
 
 ## Documentation
 
